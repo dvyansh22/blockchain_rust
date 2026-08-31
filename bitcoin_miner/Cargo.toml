@@ -1,0 +1,17 @@
+[package]
+name = "bitcoin_miner"
+version = "0.1.0"
+edition = "2021"
+authors = ["Bitcoin Miner Demo"]
+description = "A simplified Bitcoin miner demonstrating Proof-of-Work"
+
+[[bin]]
+name = "bitcoin_miner"
+path = "src/main.rs"
+
+[dependencies]
+sha2 = "0.10"
+hex = "0.4"
+chrono = "0.4"
+colored = "2.1"
+clap = { version = "4.5", features = ["derive"] }

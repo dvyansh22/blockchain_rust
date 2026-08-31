@@ -1,0 +1,19 @@
+[package]
+name = "private_blockchain"
+version = "0.1.0"
+edition = "2021"
+description = "Local Private Blockchain Network — P2P PoW simulation in Rust"
+
+[[bin]]
+name = "private_blockchain"
+path = "src/main.rs"
+
+[dependencies]
+sha2      = "0.10"
+hex       = "0.4"
+serde     = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+chrono    = "0.4"
+colored   = "2.1"
+rand      = "0.8"
+clap      = { version = "4.5", features = ["derive"] }
